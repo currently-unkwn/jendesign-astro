@@ -25,8 +25,8 @@ export const ABOUT_DATA = {
 export const CONTACT_SOURCES = [
   {
     title: "Email",
-    value: "jenya_diz@ukr.net",
-    link: "mailto:jenya_diz@ukr.net",
+    value: "kuznetsova.eugenia@ukr.net",
+    link: "mailto:kuznetsova.eugenia@ukr.net",
     icon: "",
     isSocial: false,
   },

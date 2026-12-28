@@ -21,7 +21,7 @@ interface Props {
 
 // Props
 const { title, info, id } = Astro.props;
-const { city, square, realizationYear, img } = info;
+const { city, square, realizationYear, status, img } = info;
 
 const descriptions = [
   {
@@ -35,6 +35,10 @@ const descriptions = [
   {
     category: "Year",
     text: realizationYear,
+  },
+  {
+    category: "Status",
+    text: status,
   },
 ];
 ---

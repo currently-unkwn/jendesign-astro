@@ -1,0 +1,91 @@
+---
+title: Mikhnovskoho
+info:
+  city: Kyiv, Pecherskyi district
+  square: 112м²
+  realizationYear: 2026
+  status: Visualization
+  img:
+    src: ./images/mikhnovskoho/mikhnovskoho_info-image.jpg
+    alt: "Image"
+cover:
+  image: ./images/mikhnovskoho/mikhnovskoho_cover.jpg
+  alt: "Image"
+featureProjectImages:
+  - src: ./images/mikhnovskoho/feature-project/mikhnovskoho_feature_project_002.jpg
+    alt: "Feature Image"
+    aspectRatio: "3:4"
+    colSpan: "3"
+    display: "block"
+  - src: ./images/mikhnovskoho/feature-project/mikhnovskoho_feature_project_001.jpg
+    alt: "Feature Image"
+    aspectRatio: "3:2"
+    colSpan: "3"
+    display: "none"
+  - src: ./images/mikhnovskoho/feature-project/mikhnovskoho_feature_project_004.jpg
+    alt: "Feature Image"
+    aspectRatio: "3:2"
+    colSpan: "6"
+    display: "block"
+  - src: ./images/mikhnovskoho/feature-project/mikhnovskoho_feature_project_003.jpg
+    alt: "Feature Image"
+    aspectRatio: "3:4"
+    colSpan: "6"
+    display: "block"
+projectNavImg:
+  image: ./images/mikhnovskoho/mikhnovskoho_project-nav-image.jpg
+  alt: "Image"
+  aspectRatio: "3:2"
+pubDate: 2026-12-28
+---
+
+import kitchen1 from "./images/mikhnovskoho/project-images/mikhnovskoho_project_001.jpg";
+import kitchen2 from "./images/mikhnovskoho/project-images/mikhnovskoho_project_002.jpg";
+import kitchen3 from "./images/mikhnovskoho/project-images/mikhnovskoho_project_003.jpg";
+import kitchen4 from "./images/mikhnovskoho/project-images/mikhnovskoho_project_004.jpg";
+import kitchen5 from "./images/mikhnovskoho/project-images/mikhnovskoho_project_005.jpg";
+import kitchen6 from "./images/mikhnovskoho/project-images/mikhnovskoho_project_006.jpg";
+import kitchen7 from "./images/mikhnovskoho/project-images/mikhnovskoho_project_007.jpg";
+import livingRoom1 from "./images/mikhnovskoho/project-images/mikhnovskoho_project_008.jpg";
+import livingRoom2 from "./images/mikhnovskoho/project-images/mikhnovskoho_project_009.jpg";
+import livingRoom3 from "./images/mikhnovskoho/project-images/mikhnovskoho_project_010.jpg";
+import livingRoom4 from "./images/mikhnovskoho/project-images/mikhnovskoho_project_011.jpg";
+import livingRoom5 from "./images/mikhnovskoho/project-images/mikhnovskoho_project_012.jpg";
+import livingRoom6 from "./images/mikhnovskoho/project-images/mikhnovskoho_project_013.jpg";
+import bathroom1 from "./images/mikhnovskoho/project-images/mikhnovskoho_project_014.jpg";
+import hallway1 from "./images/mikhnovskoho/project-images/mikhnovskoho_project_015.jpg";
+
+<Diptych>
+  <Half src={kitchen1} />
+  <Half src={kitchen2} />
+</Diptych>
+
+<Diptych>
+  <Half src={kitchen3} />
+  <Half src={kitchen4} />
+</Diptych>
+
+<Wide src={kitchen5} />
+
+<Diptych>
+  <Half src={kitchen6} />
+  <Half src={kitchen7} />
+</Diptych>
+
+<Narrow src={livingRoom1} />
+
+<Full src={livingRoom2} />
+
+<Diptych>
+  <Half src={livingRoom3} />
+  <Half src={livingRoom4} />
+</Diptych>
+
+<Diptych>
+  <Half src={livingRoom5} />
+  <Half src={livingRoom6} />
+</Diptych>
+
+<Wide src={bathroom1} />
+
+<Narrow src={hallway1} />

@@ -18,6 +18,7 @@ const projects = defineCollection({
         city: z.string(),
         square: z.string(),
         realizationYear: z.number(),
+        status: z.string(),
         img: z.object({
           src: image(),
           alt: z.string(),
