@@ -1,0 +1,70 @@
+---
+title: Sofia Residence
+info:
+  city: Kyiv, Pecherskyi district
+  square: 41м²
+  realizationYear: 2026
+  status: Visualization
+  img:
+    src: ./images/sofia-residence/sofia-residence_info-image.jpg
+    alt: "Image"
+cover:
+  image: ./images/sofia-residence/sofia-residence_cover.jpg
+  alt: "Image"
+featureProjectImages:
+  - src: ./images/sofia-residence/feature-project/sofia-residence_feature_project_001.jpg
+    alt: "Feature Image"
+    aspectRatio: "3:4"
+    colSpan: "3"
+    display: "block"
+  - src: ./images/sofia-residence/feature-project/sofia-residence_feature_project_002.jpg
+    alt: "Feature Image"
+    aspectRatio: "3:4"
+    colSpan: "3"
+    display: "block"
+  - src: ./images/sofia-residence/feature-project/sofia-residence_feature_project_003.jpg
+    alt: "Feature Image"
+    aspectRatio: "3:2"
+    colSpan: "6"
+    display: "none"
+  - src: ./images/sofia-residence/feature-project/sofia-residence_feature_project_004.jpg
+    alt: "Feature Image"
+    aspectRatio: "3:4"
+    colSpan: "6"
+    display: "block"
+projectNavImg:
+  image: ./images/sofia-residence/sofia-residence_project-nav-image.jpg
+  alt: "Image"
+  aspectRatio: "3:2"
+pubDate: 2026-12-29
+---
+
+import livingRoom1 from "./images/sofia-residence/project-images/sofia-residence_project_001.jpg";
+import livingRoom2 from "./images/sofia-residence/project-images/sofia-residence_project_002.jpg";
+import livingRoom3 from "./images/sofia-residence/project-images/sofia-residence_project_003.jpg";
+import livingRoom4 from "./images/sofia-residence/project-images/sofia-residence_project_004.jpg";
+import livingRoom5 from "./images/sofia-residence/project-images/sofia-residence_project_005.jpg";
+import livingRoom6 from "./images/sofia-residence/project-images/sofia-residence_project_006.jpg";
+import livingRoom7 from "./images/sofia-residence/project-images/sofia-residence_project_007.jpg";
+import livingRoom8 from "./images/sofia-residence/project-images/sofia-residence_project_008.jpg";
+import livingRoom9 from "./images/sofia-residence/project-images/sofia-residence_project_009.jpg";
+
+<Narrow src={livingRoom1} />
+
+<Wide src={livingRoom2} />
+
+<Diptych>
+  <Half src={livingRoom3} />
+  <Half src={livingRoom4} />
+</Diptych>
+
+<Diptych>
+  <Half src={livingRoom5} />
+  <Half src={livingRoom6} />
+</Diptych>
+
+<Wide src={livingRoom7} />
+
+<Narrow src={livingRoom8} />
+
+<Wide src={livingRoom9} />

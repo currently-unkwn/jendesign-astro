@@ -6,6 +6,7 @@ import { glob } from "astro/loaders";
 
 const colSpanOptions = ["3", "6"] as const;
 const displayOptions = ["none", "block"] as const;
+const statusOptions = ["Completed", "Visualization"] as const;
 
 // TODO: rewrite all configs into separate variables
 const projects = defineCollection({
@@ -18,7 +19,7 @@ const projects = defineCollection({
         city: z.string(),
         square: z.string(),
         realizationYear: z.number(),
-        status: z.string(),
+        status: z.enum(statusOptions),
         img: z.object({
           src: image(),
           alt: z.string(),
